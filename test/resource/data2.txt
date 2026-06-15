@@ -1,0 +1,2 @@
+9e544ce9849c62e9b80cf80c6ff29fdf */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory2/text.txt
+1db4bd673e0cc72202578b6c2296e485 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory2/bigLink

@@ -1,0 +1,4 @@
+33ab5639bfd8e7b95eb1d8d0b87781d4ffea4d5d */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory/folder1/linkToFile
+64975a0ac8bed466644b96ab8d2c7f7bc8d7062d */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory/folder2/folder2-1/linkToSomething
+b712bb9cd1864b6ecd2bdbcf72e81827ceb57162 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory/folder2/myFile2.txt
+33ab5639bfd8e7b95eb1d8d0b87781d4ffea4d5d */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/link_directory/myFile.txt

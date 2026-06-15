@@ -1,0 +1,8 @@
+c5adfb582800dce271176edce93cd6ab */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/hello.txt
+86fb269d190d2c85f6e0468ceca42a20 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/hello2.txt
+eef35b550443ce6b76c1c311238dad08 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/disk.png
+c5adfb582800dce271176edce93cd6ab */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/simple_directory (Copy)/hello.txt
+86fb269d190d2c85f6e0468ceca42a20 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/simple_directory (Copy)/hello2.txt
+eef35b550443ce6b76c1c311238dad08 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/simple_directory/simple_directory (Copy)/disk.png
+b757373b50c0c0371717d4a6a1ae1789 */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/something3.txt
+3c5e87403f497d6a561bd78b46d6f42d */home/khristakiev/fmi/semester3/dp/projects/checksum_calculator/test/resource/normal_directory/something.txt
